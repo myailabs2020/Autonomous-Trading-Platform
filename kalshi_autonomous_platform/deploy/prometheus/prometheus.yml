@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s 
+
+scrape_configs:
+  - job_name: 'kalshi_bot'
+    static_configs:
+      - targets: ['kalshi-core:8000'] # Docker service name
